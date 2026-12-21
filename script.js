@@ -6,7 +6,7 @@ const btn = document.getElementById("btn");
 const promise1 = () => {
     return new Promise((resolve) => {
         setTimeout(() => {
-            div.innerHTML = `<p>Result1 : ${input.value}</p>`
+            div.innerHTML = `<p>Result : ${input.value}</p>`
             resolve(`${input.value}`)
         }, 2000);
     })
@@ -16,7 +16,7 @@ const promise2 = (mul) => {
     return new Promise((resolve) => {
         setTimeout(() => {
             let multi = mul * 2;
-            div.innerHTML = `<p>Result2 : ${multi}</p>`
+            div.innerHTML = `<p>Result : ${multi}</p>`
             resolve(`${multi}`)
         }, 2000);
     })
@@ -26,7 +26,7 @@ const promise3 = (sub) => {
     return new Promise((resolve) => {
         setTimeout(() => {
             let substraction = sub - 3;
-            div.innerHTML = `<p>Result3 : ${substraction}</p>`
+            div.innerHTML = `<p>Result : ${substraction}</p>`
             resolve(`${substraction}`)
         }, 1000);
     })
@@ -36,7 +36,7 @@ const promise4 = (divide) => {
     return new Promise((resolve) => {
         setTimeout(() => {
             let division = divide / 2;
-            div.innerHTML = `<p>Result4 : ${division} </p>`
+            div.innerHTML = `<p>Result : ${division} </p>`
             resolve(`${division}`)
         }, 1000);
     })
@@ -46,7 +46,7 @@ const promise5 = (add) => {
     return new Promise((resolve) => {
         setTimeout(() => {
             addition = parseInt(add) + 10;
-            div.innerHTML = `<p>Result5 : ${addition}</p>`
+            div.innerHTML = `<p>'Final Result: ${addition}</p>`
             resolve(`${addition}`)
         }, 1000);
     })
