@@ -1,4 +1,3 @@
-//your JS code here. If required.
 const div = document.getElementById("output");
 const input = document.getElementById("ip");
 const btn = document.getElementById("btn");
@@ -7,7 +6,8 @@ const btn = document.getElementById("btn");
 const promise1 = () => {
     return new Promise((resolve) => {
         setTimeout(() => {
-            resolve(div.innerHTML = `${input.value}`, 'promise1')
+            let value = input.value ;
+            resolve(div.innerHTML = `${value}`)
         }, 2000);
     })
 }
@@ -40,8 +40,8 @@ const promise4 = (divide) => {
 const promise5 = (add) => {
     return new Promise((resolve) => {
         setTimeout(() => {
-            let addition =  parseInt(add)
-            resolve(div.innerHTML = `${addition + 10}`)
+            let addition = parseInt(add) + 10 ;
+            resolve(div.innerHTML = `${addition}`)
         }, 1000);
     })
 }
