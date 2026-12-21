@@ -45,7 +45,7 @@ const promise4 = (divide) => {
 const promise5 = (add) => {
     return new Promise((resolve) => {
         setTimeout(() => {
-            addition = parseInt(add) + 10;
+            addition = add + 10;
             div.innerHTML = `<p>'Final Result: ${addition}</p>`
             resolve(`${addition}`)
         }, 1000);
