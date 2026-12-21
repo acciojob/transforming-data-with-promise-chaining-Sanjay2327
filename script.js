@@ -7,7 +7,7 @@ const promise1 = () => {
     return new Promise((resolve) => {
         setTimeout(() => {
             div.innerHTML = `<p>Result : ${input.value}</p>`
-            resolve(`${input.value}`)
+            resolve(input.value)
         }, 2000);
     })
 }
@@ -17,7 +17,7 @@ const promise2 = (mul) => {
         setTimeout(() => {
             let multi = mul * 2;
             div.innerHTML = `<p>Result : ${multi}</p>`
-            resolve(`${multi}`)
+            resolve(multi)
         }, 2000);
     })
 }
@@ -27,7 +27,7 @@ const promise3 = (sub) => {
         setTimeout(() => {
             let substraction = sub - 3;
             div.innerHTML = `<p>Result : ${substraction}</p>`
-            resolve(`${substraction}`)
+            resolve(substraction)
         }, 1000);
     })
 }
@@ -37,7 +37,7 @@ const promise4 = (divide) => {
         setTimeout(() => {
             let division = divide / 2;
             div.innerHTML = `<p>Result : ${division} </p>`
-            resolve(`${division}`)
+            resolve(division)
         }, 1000);
     })
 }
@@ -47,7 +47,7 @@ const promise5 = (add) => {
         setTimeout(() => {
             addition = add + 10;
             div.innerHTML = `<p>'Final Result: ${addition}</p>`
-            resolve(`${addition}`)
+            resolve(addition)
         }, 1000);
     })
 }
